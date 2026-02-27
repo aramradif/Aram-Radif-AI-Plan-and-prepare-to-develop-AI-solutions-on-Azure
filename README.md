@@ -1,4 +1,6 @@
-# Aram-Radif-AI-Plan-and-prepare-to-develop-AI-solutions-on-Azure
+# Aram-Radif-AI-Planning & Developing AI Solutions on Azure with Microsoft Foundry
+
+Plan and prepare to develop AI solutions on Azure
 
 Project Structure
 azure-ai-foundry-ai-solution/
